@@ -1,6 +1,9 @@
 {
   "name": "CollinettaAI",
   "short_name": "CollinettaAI",
+  "description": "Strumenti didattici per la neurologia",
+  "lang": "it",
+  "categories": ["education", "medical"],
   "id": "/",
   "start_url": "./index.html",
   "scope": "./",

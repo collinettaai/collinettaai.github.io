@@ -30,11 +30,16 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover, interactive-widget=resizes-content">
 <title>CollinettaAI</title>
-<meta name="description" content="CollinettaAI">
+<meta name="description" content="Strumenti didattici per la neurologia">
 <meta property="og:title" content="CollinettaAI">
-<meta property="og:description" content="CollinettaAI">
+<meta property="og:description" content="Strumenti didattici per la neurologia">
 <meta name="twitter:title" content="CollinettaAI">
-<meta name="twitter:description" content="CollinettaAI">
+<meta name="twitter:description" content="Strumenti didattici per la neurologia">
+<!-- Dati strutturati (invisibili): descrivono l'app come strumento didattico per i
+     classificatori di URL (es. firewall) che vedono solo la pagina di login. -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"CollinettaAI","inLanguage":"it","applicationCategory":"Education / Medical","operatingSystem":"Web","description":"Strumenti didattici per la neurologia","audience":{"@type":"EducationalAudience","educationalRole":"student","audienceType":"Students"}}
+</script>
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32-light.png?v=4" media="(prefers-color-scheme: light)">
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32-dark.png?v=4" media="(prefers-color-scheme: dark)">
 <link rel="icon" type="image/png" sizes="16x16" href="icons/favicon-16-light.png?v=4" media="(prefers-color-scheme: light)">
@@ -1791,11 +1796,16 @@ body.search-overlay-open #search-overlay{touch-action:pan-y;overscroll-behavior-
 </head>
 <body>
 
+<noscript>
+  <h1>CollinettaAI</h1>
+  <p>Strumenti didattici per la neurologia. L'applicazione richiede JavaScript.</p>
+</noscript>
+
 <!-- Splash screen: visibile finché l'app non è pronta. Si nasconde quando JS imposta
      html.splash-done. Logo neutrale + spinner. Coerente con design system. -->
 <div id="boot-splash" aria-hidden="true">
   <div class="boot-splash-inner">
-    <svg id="cl-svg" viewBox="0 0 380 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="CollinettaAI" style="width:min(440px,84vw);height:auto;display:block">
+    <svg id="cl-svg" viewBox="0 0 380 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="CollinettaAI – strumenti didattici per la neurologia" style="width:min(440px,84vw);height:auto;display:block">
       <g id="cl-ham"></g>
       <g id="cl-fork"></g>
       <text id="cl-wm" x="190" y="108" text-anchor="middle" textLength="150" lengthAdjust="spacingAndGlyphs" font-size="33" style="font-family:var(--serif,'Fraunces','Times New Roman',serif);font-style:italic;font-weight:500">CollinettaAI</text>
